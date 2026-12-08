@@ -1,0 +1,39 @@
+# Top-Rated Mobile Car Detailing in Houston, TX
+
+Single-page SEO landing page targeting the keyword **"mobile car detailing near me"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Main page: luxury/premium animated design, 1,000+ word optimized article, responsive images with ALT text |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Lists the landing page for search engines |
+| `README.md` | This guide |
+
+## Before You Publish
+
+1. **Replace the domain.** In `robots.txt` and `sitemap.xml`, replace `YOUR-DOMAIN.com` with your real domain.
+2. **Verify the images.** The images are loaded from `https://images.unsplash.com`. Open each image URL once to confirm it loads. If any image is missing, the page hides it automatically (via `onerror`), so there are no broken icons. To use your own photos, replace the `src` value and keep the ALT text descriptive.
+3. **Check the link.** The only link on the page is the "Click Here" anchor in the second paragraph of the article, pointing to `https://www.shwash.co/houston-tx`.
+
+## SEO Notes
+
+- Title tag, meta description, and keywords include "mobile car detailing near me" and "Houston."
+- Single H1, with H2 and H3 headings organized by topic.
+- Keyword and related terms appear naturally in the intro, headings, FAQ, and image ALT text.
+- Images use descriptive ALT text and `loading="lazy"` for faster page loads.
+- Layout is responsive for mobile, tablet, and desktop.
+- Animations respect the visitor's "reduce motion" accessibility setting.
+
+## Deployment
+
+Upload all four files to the root of your web host (or any static host such as Netlify, Vercel, GitHub Pages, or Hostinger). Make sure `robots.txt` and `sitemap.xml` are at the domain root, e.g. `https://yourdomain.com/sitemap.xml`.
+
+Then submit the sitemap in **Google Search Console** under Sitemaps.
+
+## Design
+
+- Colors: charcoal black `#0a0a0c`, gold `#c9a449`, cream `#f6f1e4`
+- Fonts: Cormorant Garamond (headings) and Montserrat (body), loaded from Google Fonts
+- No JavaScript frameworks are required. The only script handles scroll reveal animations.
